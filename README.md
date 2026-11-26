@@ -1,0 +1,1 @@
+# Avalia-o-06-Pr-tica-de-Simula-o-de-Ambiente-Hier-rquico-Configura-es-de-VLANs-tipo-Acesso
